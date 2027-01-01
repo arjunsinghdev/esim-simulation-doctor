@@ -9,8 +9,23 @@ Simulation Doctor checks every successful run, and every netlist before it
 runs, for these silent failures. It explains them through the local LLM
 the AI Assistant already uses, and it can write a safe fixed netlist.
 
+![The output of an amplifier, cut flat at the bottom of every cycle](docs/clipping.png)
+
+*Demo 04: the amplifier's output is cut flat at the bottom, but ngspice
+reports success.*
+
 It runs fully offline and has no dependencies outside the Python standard
-library. It is built to plug into the eSim AI Assistant from PR #649.
+library. It is built to plug into the eSim AI Assistant from
+[PR #649](https://github.com/FOSSEE/eSim/pull/649), and is proposed to eSim
+in [PR #665](https://github.com/FOSSEE/eSim/pull/665), which is in review.
+
+Try it on a demo, with nothing to install:
+
+```
+git clone https://github.com/arjunsinghdev/esim-simulation-doctor
+cd esim-simulation-doctor
+python -m sim_doctor demos/04_clipping_amplifier
+```
 
 ## What it catches
 
